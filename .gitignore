@@ -1,0 +1,33 @@
+# ---- Betriebssystem ----
+.DS_Store
+Thumbs.db
+Desktop.ini
+ehthumbs.db
+
+# ---- Editor / lokale Tooling ----
+.claude/
+.vscode/
+.idea/
+*.swp
+
+# ---- Node / Build (falls später genutzt) ----
+node_modules/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.next/
+out/
+dist/
+build/
+.cache/
+*.log
+
+# ---- Umgebungsvariablen / Secrets ----
+.env
+.env.*
+!.env.example
+
+# ---- Temporäre Dateien ----
+*.tmp
+*.temp
+*~
